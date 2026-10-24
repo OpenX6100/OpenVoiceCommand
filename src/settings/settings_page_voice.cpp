@@ -68,6 +68,34 @@ static void make_voice_lang(SettingsPage &page) {
     page.row++;
 }
 
+/***** OPENVOICECOMMAND (voice_cmd.c) *****/
+
+static void make_voice_cmd(SettingsPage &page) {
+    page.label("OVC mic");
+
+    lv_obj_t *obj = page.dropdown_int(page.grid, *cfg.voice.cmd_mic(), " Built-in \n Hand ",
+                                      "Open Voice Command microphone");
+
+    lv_obj_set_size(obj, SMALL_6, 56);
+    lv_obj_set_grid_cell(obj, LV_GRID_ALIGN_START, 1, 6, LV_GRID_ALIGN_CENTER, page.row, 1);
+    lv_obj_center(obj);
+
+    page.row++;
+
+    /* At key: loaded at the first press of the command key (a few seconds
+     * then); At start: when the radio starts. */
+    page.label("OVC load");
+
+    obj = page.dropdown_int(page.grid, *cfg.voice.cmd_load(), " At key \n At start ",
+                            "Open Voice Command loading");
+
+    lv_obj_set_size(obj, SMALL_6, 56);
+    lv_obj_set_grid_cell(obj, LV_GRID_ALIGN_START, 1, 6, LV_GRID_ALIGN_CENTER, page.row, 1);
+    lv_obj_center(obj);
+
+    page.row++;
+}
+
 /***** PAGE *****/
 
 void make_voice_page(SettingsPage &page) {
@@ -75,6 +103,9 @@ void make_voice_page(SettingsPage &page) {
 
     make_voice(page);
     make_voice_lang(page);
+    page.delimiter();
+
+    make_voice_cmd(page);
 
     page.finish();
 }
