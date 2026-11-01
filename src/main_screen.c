@@ -71,6 +71,7 @@
 #include "lock_manager.h"
 #include "diag_log.h"
 #include "voice_cmd.h"
+#include "dialog_voice.h"
 
 #include <unistd.h>
 #include <stdint.h>
@@ -239,6 +240,12 @@ void main_screen_start_app(press_action_t app_action) {
             voice_say_text_fmt("SSTV window");
             break;
 
+        /* Voice */
+        case ACTION_APP_VOICE:
+            dialog_construct(dialog_voice, obj);
+            voice_say_text_fmt("Open Voice Command window");
+            break;
+
         default:
             break;
     }
@@ -319,6 +326,8 @@ void main_screen_action(press_action_t action) {
         case ACTION_APP_WEFAX:
         /* SSTV */
         case ACTION_APP_SSTV:
+        /* Voice */
+        case ACTION_APP_VOICE:
             main_screen_start_app(action);
             break;
 

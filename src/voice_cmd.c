@@ -1418,6 +1418,69 @@ static bool start_helper(void)
     return true;
 }
 
+/* "ovcd --list TOKENS": no model is loaded, so it answers at once. */
+static char *run_list(const vosk_paths_t *v)
+{
+    int     out[2];
+    char   *tokens = token_list();
+    char   *buf = NULL;
+    size_t  len = 0;
+    size_t  cap = 0;
+    int     st = 0;
+    pid_t   pid;
+
+    if (pipe(out) < 0) {
+        free(tokens);
+        return NULL;
+    }
+    pid = fork();
+    if (pid == 0) {
+        int null = open("/dev/null", O_WRONLY);
+
+        dup2(out[1], 1);
+        if (null >= 0) {
+            dup2(null, 2);
+        }
+        for (int fd = 3; fd < 1024; fd++) {
+            close(fd);
+        }
+        execl(v->loader, v->loader, "--library-path", v->libs, v->helper, "--list", tokens,
+              (char *)NULL);
+        _exit(127);
+    }
+    free(tokens);
+    close(out[1]);
+    if (pid < 0) {
+        close(out[0]);
+        return NULL;
+    }
+    for (;;) {
+        ssize_t r;
+
+        if (len + 4096 + 1 > cap) {
+            cap = cap ? cap * 2 : 16384;
+            buf = realloc(buf, cap);
+        }
+        r = read(out[0], buf + len, cap - len - 1);
+        if (r < 0 && errno == EINTR) {
+            continue;
+        }
+        if (r <= 0) {
+            break;
+        }
+        len += (size_t)r;
+    }
+    close(out[0]);
+    while (waitpid(pid, &st, 0) < 0 && errno == EINTR) {
+    }
+    if (!WIFEXITED(st) || WEXITSTATUS(st) != 0 || len == 0) {
+        free(buf);
+        return NULL;
+    }
+    buf[len] = '\0';
+    return buf;
+}
+
 /* ---- public --------------------------------------------------------------- */
 
 static bool key_has_action(void)
@@ -1479,4 +1542,35 @@ void voice_cmd_action(void)
             voice_say_text_fmt("%s", fail_text);
             break;
     }
+}
+
+const char *voice_cmd_status(void)
+{
+    static char text[128];
+    vosk_paths_t v;
+
+    switch (state) {
+        case V_NONE:
+            return find_vosk(&v) ? "loads at the first press, in a few seconds"
+                                 : "not installed in this image";
+        case V_LOADING:
+            return "loading, a few seconds...";
+        case V_READY:
+            return "ready";
+        case V_BEEP:
+        case V_LISTEN:
+        case V_FINAL:
+            return "listening";
+        case V_FAILED:
+            snprintf(text, sizeof(text), "%s", fail_text);
+            return text;
+    }
+    return "";
+}
+
+char *voice_cmd_list(void)
+{
+    vosk_paths_t v;
+
+    return find_vosk(&v) ? run_list(&v) : NULL;
 }

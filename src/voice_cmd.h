@@ -35,6 +35,16 @@ void voice_cmd_init(void);
 /* The key action: listen for one command, or stop listening. */
 void voice_cmd_action(void);
 
+/* For the OpenVoiceCommand window (dialog_voice.c) */
+
+/* The recogniser in a few words: "ready", "loads at the first press"... */
+const char *voice_cmd_status(void);
+
+/* The commands this build can carry out, "token<TAB>phrase" a line, from
+ * "ovcd --list" (malloc'ed; NULL when the recogniser is not installed or
+ * too old to list them). */
+char *voice_cmd_list(void);
+
 #ifdef __cplusplus
 }
 #endif

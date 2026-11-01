@@ -51,7 +51,7 @@ target_sources(${PROJECT_NAME} PUBLIC
     # SSTV
     dialog_sstv.c sstv_resources.c sstv/decoder.c sstv/encoder.c sstv/autodetect.c sstv/vis.c sstv/linesync.c sstv/preview.c sstv/sstv_denoise.c sstv/sstv_dnn.c sstv/syncgrid.c
     # OpenVoiceCommand (the recogniser, ovcd, is its own package)
-    voice_cmd.c voice_ctrl.cpp
+    voice_cmd.c voice_ctrl.cpp dialog_voice.c
 )
 
 add_subdirectory(fonts)
