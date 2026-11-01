@@ -30,6 +30,10 @@ char *ovc_grammar_json(void);
 /* The phrases one a line, for checking them against a model. */
 void ovc_print_phrases(void);
 
+/* The commands for people: "token<TAB>phrase" a line, each phrase once,
+ * then "FREQ<TAB>frequency ..." and "POWER<TAB>power ..." with examples. */
+void ovc_print_list(void);
+
 /* One command being said. */
 typedef struct {
     char   heard[160];          /* the words so far, without [unk] */

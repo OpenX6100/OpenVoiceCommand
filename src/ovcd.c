@@ -23,6 +23,8 @@
  *    ovcd MODEL_DIR TOKENS      TOKENS: what the GUI can carry out,
  *                               comma separated ("*": everything)
  *    ovcd --phrases [TOKENS]    the phrases, one a line
+ *    ovcd --list [TOKENS]       the commands, "token<TAB>phrase" a line,
+ *                               for the GUI's list of commands
  *
  *  GUI -> stdin, binary records:
  *    'S'                        a command starts (forget what came before)
@@ -164,9 +166,14 @@ int main(int argc, char **argv)
         ovc_print_phrases();
         return 0;
     }
+    if (argc >= 2 && strcmp(argv[1], "--list") == 0) {
+        ovc_commands_enable(argc >= 3 ? argv[2] : "*");
+        ovc_print_list();
+        return 0;
+    }
     if (argc != 3) {
-        fprintf(stderr, "usage: %s MODEL_DIR TOKENS\n       %s --phrases [TOKENS]\n", argv[0],
-                argv[0]);
+        fprintf(stderr, "usage: %s MODEL_DIR TOKENS\n       %s --phrases [TOKENS]\n"
+                "       %s --list [TOKENS]\n", argv[0], argv[0], argv[0]);
         return 2;
     }
     ovc_commands_enable(argv[2]);

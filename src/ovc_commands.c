@@ -616,3 +616,28 @@ bool ovc_decide(ovc_session_t *s, bool last, double now, char *out, size_t size)
     s->done = true;
     return true;
 }
+
+void ovc_print_list(void)
+{
+    for (size_t i = 0; i < NCMDS; i++) {
+        bool seen = false;
+
+        for (size_t j = 0; j < i; j++) {
+            seen |= strcmp(cmds[j].phrase, cmds[i].phrase) == 0;
+        }
+        if (cmds[i].on && !seen) {
+            printf("%s\t%s\n", cmds[i].token, cmds[i].phrase);
+        }
+    }
+    if (freq_on) {
+        printf("FREQ\tfrequency seven one five five\n"
+               "FREQ\tfrequency one four zero seven four point five\n");
+    }
+    if (power_on) {
+        printf("POWER\tpower five watts\n"
+               "POWER\tpower one watt\n");
+        if (NPOWER_MW > 0) {
+            printf("POWER\tpower %s\n", power_mw[0]);
+        }
+    }
+}
