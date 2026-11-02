@@ -1,6 +1,6 @@
 /*
  *  SPDX-License-Identifier: GPL-3.0-or-later
- *  Copyright (c) 2026 Krzysztof Myszkowski SP2KMO
+ *  Copyright (c) 2026 Kris SP2KMO
  *  Part of OpenX6100 (github.com/OpenX6100)
  *
  *  vosk_test - OpenVoiceCommand: can the X6100 recognise spoken commands with Vosk?

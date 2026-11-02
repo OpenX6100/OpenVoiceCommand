@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Copyright (c) 2026 Krzysztof Myszkowski SP2KMO
+# Copyright (c) 2026 Kris SP2KMO
 # Part of OpenX6100 (github.com/OpenX6100)
 #
 # OpenVoiceCommand: write the word list stored inside a Vosk/Kaldi Gr.fst as words.txt,
