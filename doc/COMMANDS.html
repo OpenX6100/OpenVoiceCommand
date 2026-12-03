@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>OpenVoiceCommand: command list</title>
+<style>
+  @page { size: A4; margin: 14mm 10mm 16mm 14mm; }
+  @page :first { margin-top: 6mm; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9pt; color: #1b1f24; line-height: 1.25; margin: 0; }
+  h1 { font-size: 19pt; margin: 0 0 2mm 0; padding-top: 9mm; letter-spacing: -0.2pt; }
+  .team { position: absolute; top: 0; right: 0; font-size: 15pt; font-weight: bold; color: #2a5d8f; white-space: nowrap; line-height: 1; }
+  body { position: relative; }
+  .sub { color: #50575f; margin: 0 0 4mm 0; font-size: 10pt; }
+  .how { border: 1px solid #c9d3dd; background: #f3f6f9; border-radius: 4px; padding: 3mm 4mm; margin-bottom: 5mm; }
+  .how p { margin: 0 0 1.5mm 0; }
+  .how p:last-child { margin-bottom: 0; }
+  h2 { font-size: 11.5pt; margin: 3.2mm 0 1mm 0; padding-bottom: 1mm; border-bottom: 1.5px solid #2a5d8f; color: #1d4a75; break-after: avoid; }
+  table { width: 100%; border-collapse: collapse; break-inside: auto; }
+  tr { break-inside: avoid; }
+  td { padding: 0.55mm 2mm; vertical-align: top; border-bottom: 1px solid #e3e7eb; }
+  td.say { width: 46%; font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: 9pt; color: #0f3d66; }
+  td.say span.alt { color: #66707a; }
+  .note { color: #50575f; font-size: 8.8pt; margin: 1.5mm 0 0 0; }
+  .cols { columns: 2; column-gap: 8mm; }
+  .cols .block { break-inside: avoid; }
+  footer { margin-top: 6mm; color: #66707a; font-size: 8.5pt; border-top: 1px solid #e3e7eb; padding-top: 2mm; }
+  code { font-family: "DejaVu Sans Mono", Consolas, monospace; font-size: 8.8pt; }
+</style>
+</head>
+<body>
+
+<div class="team">OpenX6100 Team</div>
+<h1>OpenVoiceCommand</h1>
+<p class="sub">Voice commands for the Xiegu X6100: the full command list</p>
+
+<div class="how">
+  <p><b>How to use it.</b> Press <b>HMic F2</b> (the default; any long-press or HMic key can be set to "OpenVoiceCommand" in Settings). A short high beep means: speak now. Say one command; the radio carries it out and shows what it did, and with Voice mode on it also says it, errors included. If you say nothing, a low beep tells you it has stopped listening. Press the key again while it listens to cancel. The speaker is silent while it listens.</p>
+  <p><b>The first press.</b> The recogniser loads at the first press of the key, which takes a few seconds ("Open Voice Command loading"); after that every command is answered at once. To have it ready from the start, set <b>Settings &gt; Voice &gt; OVC load</b> to <b>At start</b>.</p>
+  <p><b>With a Bluetooth headset.</b> When a headset is connected and its listening is on (Bluetooth window, the Audio button: on), commands are heard through the headset's microphone and the beeps and answers play in its earphones; the radio's own microphone is not used. The first time, the headset changes to its hands-free mode, which takes a second or two.</p>
+  <p><b>Who it is for.</b> Operators with impaired sight, and everyone else: it reaches menus, windows and settings by voice instead of hunting for them with the keys.</p>
+  <p><b>On the screen.</b> Its messages start with <b>OVC:</b> (OpenVoiceCommand), and its settings are <b>OVC mic</b> (hand or built-in microphone) and <b>OVC load</b>.</p>
+  <p><b>How to say it.</b> English only. Letters are spoken one by one: <code>u s b</code> is "U S B", <code>r t t y</code> is "R T T Y". Recognition runs on the radio itself, without the internet. No command keys the transmitter: there is no tune, SWR scan, VOX on or CQ.</p>
+</div>
+
+<h2>Bands</h2>
+<table>
+<tr><td class="say">band up / band down</td><td>Next or previous band</td></tr>
+<tr><td class="say">one sixty meters</td><td>160 m (1.900 MHz)</td></tr>
+<tr><td class="say">eighty meters</td><td>80 m (3.650 MHz)</td></tr>
+<tr><td class="say">sixty meters</td><td>60 m (5.357 MHz)</td></tr>
+<tr><td class="say">forty meters</td><td>40 m (7.100 MHz)</td></tr>
+<tr><td class="say">thirty meters</td><td>30 m (10.125 MHz)</td></tr>
+<tr><td class="say">twenty meters</td><td>20 m (14.150 MHz)</td></tr>
+<tr><td class="say">seventeen meters</td><td>17 m (18.100 MHz)</td></tr>
+<tr><td class="say">fifteen meters</td><td>15 m (21.200 MHz)</td></tr>
+<tr><td class="say">twelve meters</td><td>12 m (24.930 MHz)</td></tr>
+<tr><td class="say">ten meters</td><td>10 m (28.500 MHz)</td></tr>
+<tr><td class="say">six meters</td><td>6 m (50.150 MHz)</td></tr>
+</table>
+<p class="note">The radio returns to the frequency and mode last used on that band, as with the band keys.</p>
+
+<h2>Frequency and memories</h2>
+<table>
+<tr><td class="say">frequency <i>digits</i> [point <i>digits</i>]</td><td>Tune to that frequency in kHz, digit by digit: "frequency seven one five five" is 7155 kHz, "frequency one four two three zero point five" is 14230.5 kHz</td></tr>
+<tr><td class="say">frequency up / frequency down</td><td>1 kHz up or down</td></tr>
+<tr><td class="say">memory one &hellip; memory nine</td><td>Recall that memory (as the hand microphone's keys 1 to 9); says so if it is empty</td></tr>
+<tr><td class="say">what frequency</td><td>Shows and says the current frequency</td></tr>
+<tr><td class="say">what band</td><td>Says the band, e.g. "40 meters"</td></tr>
+</table>
+
+<h2>Mode</h2>
+<table>
+<tr><td class="say">u s b <span class="alt">/ upper side band</span></td><td>USB</td></tr>
+<tr><td class="say">l s b <span class="alt">/ lower side band</span></td><td>LSB</td></tr>
+<tr><td class="say">c w</td><td>CW</td></tr>
+<tr><td class="say">c w reverse</td><td>CW-R</td></tr>
+<tr><td class="say">a m</td><td>AM</td></tr>
+<tr><td class="say">f m</td><td>NFM</td></tr>
+<tr><td class="say">digital</td><td>USB-D</td></tr>
+<tr><td class="say">lower digital</td><td>LSB-D</td></tr>
+<tr><td class="say">what mode</td><td>Shows and says the current mode</td></tr>
+</table>
+<p class="note">Each can also be said with "mode" in front: "mode u s b".</p>
+
+<h2>Windows</h2>
+<table>
+<tr><td class="say">settings</td><td>Settings</td></tr>
+<tr><td class="say">recorder</td><td>Audio recorder</td></tr>
+<tr><td class="say">q t h <span class="alt">/ locator</span></td><td>QTH locator</td></tr>
+<tr><td class="say">call sign</td><td>Call sign</td></tr>
+<tr><td class="say">g p s</td><td>GPS</td></tr>
+<tr><td class="say">wifi <span class="alt">/ wi fi</span></td><td>WiFi</td></tr>
+<tr><td class="say">bluetooth</td><td>Bluetooth</td></tr>
+<tr><td class="say">f t eight / f t four / f t two</td><td>FT8, FT4, FT2</td></tr>
+<tr><td class="say">r t t y <span class="alt">/ teletype</span></td><td>RTTY</td></tr>
+<tr><td class="say">w s p r <span class="alt">/ whisper</span></td><td>WSPR</td></tr>
+<tr><td class="say">p s k <span class="alt">/ p s k thirty one</span></td><td>PSK31</td></tr>
+<tr><td class="say">olivia</td><td>Olivia</td></tr>
+<tr><td class="say">j t t y</td><td>JTTY</td></tr>
+<tr><td class="say">j s eight</td><td>JS8</td></tr>
+<tr><td class="say">weather fax</td><td>WeFax</td></tr>
+<tr><td class="say">s s t v</td><td>SSTV</td></tr>
+<tr><td class="say">close <span class="alt">/ close window / exit</span></td><td>Close the open window</td></tr>
+</table>
+<p class="note">Each window can also be said with "open" in front: "open settings". FT2, WSPR, PSK31, Olivia, JTTY, JS8, WeFax and SSTV are there when the image includes those applications.</p>
+
+<h2>Power</h2>
+<table>
+<tr><td class="say">power <i>value</i> [watts]</td><td>0.1 to 10 W: "power five watts", "power point five", "power one point five watts", "power ten"</td></tr>
+<tr><td class="say">power <i>N</i> hundred <span class="alt">/ one thousand / fifteen hundred / two thousand</span></td><td>In milliwatts: "power two hundred" is 200 mW (0.2 W)</td></tr>
+<tr><td class="say">power up / power down</td><td>1 W more or less</td></tr>
+<tr><td class="say">what power</td><td>Shows and says the power</td></tr>
+</table>
+<p class="note">In a digital-mode window (FT8, FT4, FT2, JS8, WSPR, PSK31, Olivia, JTTY) the power stays at most 5 W, as the window itself allows, and "filter wide" / "filter narrow" leave the filter as the window set it; the radio says so. In the JS8 window, noise reduction, the noise blanker and the notch stay off.</p>
+<p class="note">In the WSPR window the same commands set WSPR's own transmit power, 100 mW to 2 W in 100 mW steps ("power three hundred", "power one watt"), and "what power" says it.</p>
+
+<h2>Audio and receiver</h2>
+<table>
+<tr><td class="say">volume up / volume down</td><td>Volume 3 steps up or down</td></tr>
+<tr><td class="say">volume zero &hellip; volume fifty five</td><td>Volume to that value, in steps of five (zero, five, ten, fifteen, twenty, twenty five &hellip; fifty five)</td></tr>
+<tr><td class="say">mute</td><td>Mute on or off</td></tr>
+<tr><td class="say">squelch up / squelch down</td><td>Squelch 5 steps up or down</td></tr>
+<tr><td class="say">squelch off</td><td>Squelch to 0</td></tr>
+<tr><td class="say">r f gain up / r f gain down</td><td>RF gain 10 steps up or down</td></tr>
+<tr><td class="say">filter wide / filter narrow</td><td>Filter 500 Hz wider or narrower</td></tr>
+<tr><td class="say">noise reduction on / off <span class="alt">/ n r on / off</span></td><td>Noise reduction</td></tr>
+<tr><td class="say">n b on / n b off</td><td>Noise blanker</td></tr>
+<tr><td class="say">notch on / notch off</td><td>Digital notch filter</td></tr>
+<tr><td class="say">a g c off / slow / fast / auto</td><td>AGC</td></tr>
+<tr><td class="say">a t t on / a t t off</td><td>Attenuator</td></tr>
+<tr><td class="say">pre amp on / off <span class="alt">/ p r e on / off</span></td><td>Preamplifier</td></tr>
+<tr><td class="say">what volume</td><td>Says the volume</td></tr>
+<tr><td class="say">s meter <span class="alt">/ signal</span></td><td>Says the S-meter: "S 7", "S 9 plus 20 d B"</td></tr>
+</table>
+
+<h2>Transmitter settings (none of them transmits)</h2>
+<table>
+<tr><td class="say">compressor up / compressor down</td><td>Speech compressor</td></tr>
+<tr><td class="say">tuner on / tuner off</td><td>Antenna tuner in or out (does not start a tune)</td></tr>
+<tr><td class="say">vox off <span class="alt">/ v o x off</span></td><td>VOX off (switching it on is left to the keys)</td></tr>
+</table>
+
+<h2>VFO and tuning</h2>
+<table>
+<tr><td class="say">v f o a / v f o b</td><td>Select VFO A or B</td></tr>
+<tr><td class="say">split on / split off</td><td>Split</td></tr>
+<tr><td class="say">step up / step down</td><td>Tuning step</td></tr>
+<tr><td class="say">zoom in / zoom out</td><td>Spectrum zoom</td></tr>
+<tr><td class="say">r i t off / x i t off</td><td>RIT or XIT off</td></tr>
+</table>
+
+<h2>Display</h2>
+<table>
+<tr><td class="say">text large / text compact</td><td>Decoder text size in the digital-mode windows</td></tr>
+<tr><td class="say">a l c on / a l c off</td><td>ALC meter</td></tr>
+</table>
+
+<h2>WiFi and Bluetooth</h2>
+<table>
+<tr><td class="say">wifi on / wifi off <span class="alt">(or wi fi)</span></td><td>WiFi on or off; off also switches Bluetooth off (one chip)</td></tr>
+<tr><td class="say">wifi scan</td><td>Opens the WiFi window and scans</td></tr>
+<tr><td class="say">bluetooth on / bluetooth off</td><td>Bluetooth</td></tr>
+<tr><td class="say">bluetooth scan</td><td>Opens the Bluetooth window and scans</td></tr>
+<tr><td class="say">next device / previous device</td><td>Moves through the Bluetooth device list</td></tr>
+<tr><td class="say">bluetooth connect / bluetooth disconnect</td><td>The highlighted device</td></tr>
+<tr><td class="say">bluetooth forget</td><td>Forgets the highlighted device; it must be said twice within 8 seconds</td></tr>
+</table>
+
+<h2>Other</h2>
+<table>
+<tr><td class="say">start recording / stop recording</td><td>Audio recorder</td></tr>
+<tr><td class="say">screenshot <span class="alt">/ screen shot</span></td><td>Screenshot</td></tr>
+<tr><td class="say">battery</td><td>Battery information</td></tr>
+<tr><td class="say">what time</td><td>Says the time in UTC</td></tr>
+<tr><td class="say">help</td><td>Shows and says a few example commands and the help groups</td></tr>
+<tr><td class="say">help bands / help modes / help windows / help audio / help questions</td><td>Shows and reads the commands of that group</td></tr>
+<tr><td class="say">cancel</td><td>Nothing: stops listening</td></tr>
+</table>
+
+<footer>
+  OpenVoiceCommand &middot; Kris SP2KMO, 2026 &middot; GPL-3.0-or-later &middot; A word outside this list is not taken for a command.
+</footer>
+</body>
+</html>
