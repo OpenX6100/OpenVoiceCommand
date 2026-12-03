@@ -35,7 +35,7 @@ typedef struct {
  * hence "n b", "a t t", "pre amp" and "p r e".
  *
  * Left out on purpose: anything that keys the transmitter (tune, SWR
- * scan, VOX on, a CQ in a digital window).
+ * scan, even its window, VOX on, a CQ in a digital window).
  *
  * A window can be named alone ("settings") or with "open" before it.
  * "power" followed by a value is not here: see the power lists below.
@@ -105,6 +105,15 @@ static cmd_t cmds[] = {
     {"weather fax",             "app_wefax"},
     {"open s s t v",            "app_sstv"},
     {"s s t v",                 "app_sstv"},
+    {"open nav tex",            "app_navtex"},
+    {"nav tex",                 "app_navtex"},
+    {"open d s c",              "app_dsc"},
+    {"d s c",                   "app_dsc"},
+    {"open channels",           "app_channels"},
+    {"channels",                "app_channels"},
+    {"open voice commands",     "app_voice"},
+    {"voice commands",          "app_voice"},
+    {"command list",            "app_voice"},
     {"open settings",           "app_settings"},
     {"settings",                "app_settings"},
     {"open g p s",              "app_gps"},
@@ -125,6 +134,8 @@ static cmd_t cmds[] = {
     {"close window",            "close"},
     {"close",                   "close"},
     {"exit",                    "close"},
+    {"back",                    "back"},
+    {"go back",                 "back"},
 
     /* audio */
     {"volume up",               "vol_up"},
@@ -237,6 +248,9 @@ static cmd_t cmds[] = {
     {"memory seven",            "mem_7"},
     {"memory eight",            "mem_8"},
     {"memory nine",             "mem_9"},
+    {"next channel",            "ch_next"},
+    {"previous channel",        "ch_prev"},
+    {"save channel",            "ch_save"},
     {"help",                    "help"},
     {"help bands",              "help_bands"},
     {"help modes",              "help_modes"},
