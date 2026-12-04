@@ -32,12 +32,12 @@ The protocol between them is at the top of `src/ovcd.c`.
 | `src/vosk_api.h` | Vosk 0.3.45 API header (Apache-2.0, Alpha Cephei) |
 | `runtime/` | what goes into the image: `bin/ovcd`, its libraries, the model (`runtime/README.md`) |
 | `doc/COMMANDS.html` | every command, for users (print it to PDF to share) |
+| `doc/OpenVoiceCommand.pdf` | `doc/COMMANDS.html` printed to A4 |
 | `tools/build.sh` | builds `runtime/bin/ovcd` and the test tools |
 | `tools/vosk_test.c` | recognises MP3/WAV files against the phrase list (minimp3: CC0) |
 | `tools/fst_words.py` | writes `graph/words.txt` from `Gr.fst`, so `Gr.fst` can go |
 | `tools/phrases.py` | the phrases, for `vosk_test` |
 | `tools/run.sh`, `tools/info.sh` | start `vosk_test` with the package's libraries; memory, space and CPU of the radio |
-| `buildroot/package/openvoicecommand/` | the Buildroot package, for `br2_external/package/` |
 
 ## Building
 
@@ -48,8 +48,11 @@ needs `gcc-arm-linux-gnueabihf` and `g++-arm-linux-gnueabihf` (Ubuntu
 into `runtime/lib`, and puts `vosk_test`, `run.sh`, `info.sh` and the
 phrase list into `build/`.
 
-In the image, the Buildroot package installs `runtime/` to
-`/usr/share/openvoicecommand`.
+In the image, the Buildroot package `openvoicecommand`
+(OpenX6100/AetherX6100Buildroot, `br2_external/package/openvoicecommand`)
+installs `runtime/` from a tag of this repository to
+`/usr/share/openvoicecommand`. A new release: commit the rebuilt
+`runtime/`, tag it, and move `OPENVOICECOMMAND_VERSION` to the tag.
 
 ## Testing the phrases on the radio
 
