@@ -55,6 +55,18 @@ static cmd_t cmds[] = {
     {"twelve meters",           "band_12"},
     {"ten meters",              "band_10"},
     {"six meters",              "band_6"},
+    /* the same with "band" first, as many say it */
+    {"band one sixty meters",   "band_160"},
+    {"band eighty meters",      "band_80"},
+    {"band sixty meters",       "band_60"},
+    {"band forty meters",       "band_40"},
+    {"band thirty meters",      "band_30"},
+    {"band twenty meters",      "band_20"},
+    {"band seventeen meters",   "band_17"},
+    {"band fifteen meters",     "band_15"},
+    {"band twelve meters",      "band_12"},
+    {"band ten meters",         "band_10"},
+    {"band six meters",         "band_6"},
 
     /* modes */
     {"mode upper side band",    "mode_usb"},
