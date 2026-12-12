@@ -176,9 +176,12 @@ static cmd_t cmds[] = {
     {"r f gain down",           "rfg_down"},
     {"filter wide",             "filter_wide"},
     {"filter narrow",           "filter_narrow"},
-    /* 0.3.0: filter widths, IF shift, auto notch, NR and NB levels */
-    {"filter wider",            "filter_wider"},
-    {"filter narrower",         "filter_narrower"},
+    /* 0.3.0: filter widths, IF shift, auto notch, NR and NB levels.
+     * "filter up / down", not "wider / narrower": "narrower" was heard as
+     * "narrow" (500 Hz). No "three thousand": with it in the grammar,
+     * "power three hundred" could be heard as "power three thousand". */
+    {"filter up",               "filter_wider"},
+    {"filter down",             "filter_narrower"},
     {"filter two fifty",        "filter_250"},
     {"filter two hundred fifty", "filter_250"},
     {"filter five hundred",     "filter_500"},
@@ -188,7 +191,6 @@ static cmd_t cmds[] = {
     {"filter two point four",   "filter_2400"},
     {"filter twenty seven hundred", "filter_2700"},
     {"filter two point seven",  "filter_2700"},
-    {"filter three thousand",   "filter_3000"},
     {"shift up",                "shift_up"},
     {"shift down",              "shift_down"},
     {"i f shift up",            "shift_up"},
@@ -234,7 +236,8 @@ static cmd_t cmds[] = {
     {"vox off",                 "vox_off"},
     {"v o x off",               "vox_off"},
 
-    /* CW key and decoder (0.3.0) */
+    /* CW key and decoder (0.3.0); not "c w decoder": a pause after "c w"
+     * would switch the mode and drop the rest */
     {"key speed up",            "key_speed_up"},
     {"key speed down",          "key_speed_down"},
     {"key speed fifteen",       "key_speed_15"},
@@ -242,8 +245,6 @@ static cmd_t cmds[] = {
     {"key speed twenty five",   "key_speed_25"},
     {"key speed thirty",        "key_speed_30"},
     {"key speed thirty five",   "key_speed_35"},
-    {"c w decoder on",          "cw_decoder_on"},
-    {"c w decoder off",         "cw_decoder_off"},
     {"decoder on",              "cw_decoder_on"},
     {"decoder off",             "cw_decoder_off"},
 
@@ -312,8 +313,8 @@ static cmd_t cmds[] = {
     {"what a g c",              "what_agc"},
     {"what step",               "what_step"},
     {"what squelch",            "what_squelch"},
-    {"what locator",            "what_locator"},
     {"what grid",               "what_locator"},
+    {"what locator",            "what_locator"},
     {"what address",            "what_address"},
     {"what i p",                "what_address"},
     {"status",                  "status"},
