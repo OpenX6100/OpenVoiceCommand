@@ -38,14 +38,14 @@
   <p><b>The first press.</b> The recogniser loads at the first press of the key, which takes a few seconds ("Open Voice Command loading"); after that every command is answered at once. To have it ready from the start, set <b>Settings &gt; Voice &gt; OpenVoiceCommand load</b> to <b>At start</b>.</p>
   <p><b>With a Bluetooth headset.</b> When a headset is connected and its listening is on (Bluetooth window, the Audio button: on), commands are heard through the headset's microphone and the beeps and answers play in its earphones; the radio's own microphone is not used. The first time, the headset changes to its hands-free mode, which takes a second or two.</p>
   <p><b>Who it is for.</b> Operators with impaired sight, and everyone else: it reaches menus, windows and settings by voice instead of hunting for them with the keys.</p>
-  <p><b>On the screen.</b> Its messages start with <b>OVC:</b> (OpenVoiceCommand). Everything about it is in <b>Settings &gt; Voice</b>: <b>OpenVoiceCommand mic</b> (hand or built-in microphone), <b>OpenVoiceCommand load</b>, a <b>Press &amp; Speak</b> button, and how to use it with every command, in large print; turn the MFK to go through the lines, and with Voice mode on each is read out.</p>
+  <p><b>On the screen.</b> Its messages start with <b>OVC:</b> (OpenVoiceCommand). Everything about it is in <b>Settings &gt; Voice</b>: <b>OpenVoiceCommand mic</b> (hand or built-in microphone), <b>OpenVoiceCommand load</b>, a <b>Press &amp; Speak</b> button, and how to use it with every command, in large print; turn the MFK to go through the lines, and with Voice mode on each is read out; a press of the MFK reads it again.</p>
   <p><b>How to say it.</b> English only. Letters are spoken one by one: <code>u s b</code> is "U S B", <code>r t t y</code> is "R T T Y". Recognition runs on the radio itself, without the internet. No command keys the transmitter: there is no tune, SWR scan, VOX on or CQ.</p>
 </div>
 
 <h2>Bands</h2>
 <table>
 <tr><td class="say">band up / band down</td><td>Next or previous band</td></tr>
-<tr><td class="say">one sixty meters</td><td>160 m (1.900 MHz)</td></tr>
+<tr><td class="say">one sixty meters <span class="alt">/ one hundred sixty meters</span></td><td>160 m (1.900 MHz)</td></tr>
 <tr><td class="say">eighty meters</td><td>80 m (3.650 MHz)</td></tr>
 <tr><td class="say">sixty meters</td><td>60 m (5.357 MHz)</td></tr>
 <tr><td class="say">forty meters</td><td>40 m (7.100 MHz)</td></tr>
@@ -57,7 +57,7 @@
 <tr><td class="say">ten meters</td><td>10 m (28.500 MHz)</td></tr>
 <tr><td class="say">six meters</td><td>6 m (50.150 MHz)</td></tr>
 </table>
-<p class="note">The radio returns to the frequency and mode last used on that band, as with the band keys.</p>
+<p class="note">Each band can also be said with "band" in front: "band six meters", "band eighty meters". The radio returns to the frequency and mode last used on that band, as with the band keys.</p>
 
 <h2>Frequency and memories</h2>
 <table>
@@ -118,25 +118,34 @@
 <tr><td class="say">power up / power down</td><td>1 W more or less</td></tr>
 <tr><td class="say">what power</td><td>Shows and says the power</td></tr>
 </table>
-<p class="note">In a digital-mode window (FT8, FT4, FT2, JS8, WSPR, PSK31, Olivia, JTTY) the power stays at most 5 W, as the window itself allows, and "filter wide" / "filter narrow" leave the filter as the window set it; the radio says so. In the JS8 window, noise reduction, the noise blanker and the notch stay off.</p>
+<p class="note">In a digital-mode window (FT8, FT4, FT2, JS8, WSPR, PSK31, Olivia, JTTY) the power stays at most 5 W, as the window itself allows, and the filter commands leave the filter as the window set it; the radio says so. In the JS8 window, noise reduction, the noise blanker and the notch (auto too) stay off.</p>
 <p class="note">In the WSPR window the same commands set WSPR's own transmit power, 100 mW to 2 W in 100 mW steps ("power three hundred", "power one watt"), and "what power" says it.</p>
 
 <h2>Audio and receiver</h2>
 <table>
-<tr><td class="say">volume up / volume down</td><td>Volume 3 steps up or down</td></tr>
+<tr><td class="say">volume up / volume down <span class="alt">/ louder / quieter</span></td><td>Volume 3 steps up or down</td></tr>
 <tr><td class="say">volume zero &hellip; volume fifty five</td><td>Volume to that value, in steps of five (zero, five, ten, fifteen, twenty, twenty five &hellip; fifty five)</td></tr>
 <tr><td class="say">mute</td><td>Mute on or off</td></tr>
 <tr><td class="say">squelch up / squelch down</td><td>Squelch 5 steps up or down</td></tr>
 <tr><td class="say">squelch off</td><td>Squelch to 0</td></tr>
 <tr><td class="say">r f gain up / r f gain down</td><td>RF gain 10 steps up or down</td></tr>
 <tr><td class="say">filter wide / filter narrow</td><td>Filter 500 Hz wider or narrower</td></tr>
+<tr><td class="say">filter up / filter down</td><td>Filter 100 Hz wider or narrower</td></tr>
+<tr><td class="say">filter two fifty / five hundred / eighteen hundred / twenty four hundred / twenty seven hundred</td><td>Filter width 250, 500, 1800, 2400 or 2700 Hz; also "filter two hundred fifty", "filter one point eight", "filter two point four", "filter two point seven"</td></tr>
+<tr><td class="say">shift up / shift down <span class="alt">/ i f shift up / down</span></td><td>IF shift 100 Hz up or down</td></tr>
+<tr><td class="say">shift center <span class="alt">/ shift zero</span></td><td>IF shift back to 0</td></tr>
 <tr><td class="say">noise reduction on / off <span class="alt">/ n r on / off</span></td><td>Noise reduction</td></tr>
+<tr><td class="say">noise reduction up / down <span class="alt">/ n r up / down</span></td><td>Noise reduction level 10 up or down</td></tr>
 <tr><td class="say">n b on / n b off</td><td>Noise blanker</td></tr>
+<tr><td class="say">n b up / n b down</td><td>Noise blanker level 10 up or down</td></tr>
 <tr><td class="say">notch on / notch off</td><td>Digital notch filter</td></tr>
+<tr><td class="say">notch auto on / off <span class="alt">/ auto notch on / off</span></td><td>The notch finds the tone itself</td></tr>
 <tr><td class="say">a g c off / slow / fast / auto</td><td>AGC</td></tr>
 <tr><td class="say">a t t on / a t t off</td><td>Attenuator</td></tr>
 <tr><td class="say">pre amp on / off <span class="alt">/ p r e on / off</span></td><td>Preamplifier</td></tr>
 <tr><td class="say">what volume</td><td>Says the volume</td></tr>
+<tr><td class="say">what filter</td><td>Says the filter width: "filter 2400 hertz"</td></tr>
+<tr><td class="say">what a g c / what squelch</td><td>Says the AGC or the squelch</td></tr>
 <tr><td class="say">s meter <span class="alt">/ signal</span></td><td>Says the S-meter: "S 7", "S 9 plus 20 d B"</td></tr>
 </table>
 
@@ -147,25 +156,38 @@
 <tr><td class="say">vox off <span class="alt">/ v o x off</span></td><td>VOX off (switching it on is left to the keys)</td></tr>
 </table>
 
+<h2>CW key and decoder</h2>
+<table>
+<tr><td class="say">key speed up / key speed down</td><td>Keyer speed 2 WPM up or down</td></tr>
+<tr><td class="say">key speed fifteen / twenty / twenty five / thirty / thirty five</td><td>Keyer speed in WPM</td></tr>
+<tr><td class="say">decoder on / decoder off</td><td>CW decoder</td></tr>
+</table>
+
 <h2>VFO and tuning</h2>
 <table>
 <tr><td class="say">v f o a / v f o b</td><td>Select VFO A or B</td></tr>
+<tr><td class="say">v f o copy <span class="alt">/ copy v f o / a equals b</span></td><td>Copies the current VFO to the other, as a long press of A/B</td></tr>
 <tr><td class="say">split on / split off</td><td>Split</td></tr>
 <tr><td class="say">step up / step down</td><td>Tuning step</td></tr>
+<tr><td class="say">what step</td><td>Says the tuning step</td></tr>
 <tr><td class="say">zoom in / zoom out</td><td>Spectrum zoom</td></tr>
 <tr><td class="say">r i t off / x i t off</td><td>RIT or XIT off</td></tr>
+<tr><td class="say">r i t up / r i t down <span class="alt">/ clarifier up / down</span></td><td>RIT 50 Hz up or down</td></tr>
+<tr><td class="say">x i t up / x i t down</td><td>XIT 50 Hz up or down</td></tr>
 </table>
 
 <h2>Display</h2>
 <table>
 <tr><td class="say">text large / text compact</td><td>Decoder text size in the digital-mode windows</td></tr>
 <tr><td class="say">a l c on / a l c off</td><td>ALC meter</td></tr>
+<tr><td class="say">brightness up / down <span class="alt">/ brighter / dimmer</span></td><td>Screen brightness one step (0 to 9)</td></tr>
 </table>
 
 <h2>WiFi and Bluetooth</h2>
 <table>
 <tr><td class="say">wifi on / wifi off <span class="alt">(or wi fi)</span></td><td>WiFi on or off; off also switches Bluetooth off (one chip)</td></tr>
 <tr><td class="say">wifi scan</td><td>Opens the WiFi window and scans</td></tr>
+<tr><td class="say">what address <span class="alt">/ what i p</span></td><td>Says the radio's WiFi address, for the web page and network CAT</td></tr>
 <tr><td class="say">bluetooth on / bluetooth off</td><td>Bluetooth</td></tr>
 <tr><td class="say">bluetooth scan</td><td>Opens the Bluetooth window and scans</td></tr>
 <tr><td class="say">next device / previous device</td><td>Moves through the Bluetooth device list</td></tr>
@@ -179,6 +201,9 @@
 <tr><td class="say">screenshot <span class="alt">/ screen shot</span></td><td>Screenshot</td></tr>
 <tr><td class="say">battery</td><td>Battery information</td></tr>
 <tr><td class="say">what time</td><td>Says the time in UTC</td></tr>
+<tr><td class="say">radio status <span class="alt">/ status</span></td><td>Band, frequency, mode, power and volume at once</td></tr>
+<tr><td class="say">what grid <span class="alt">/ what locator</span></td><td>Says the QTH locator, letter by letter</td></tr>
+<tr><td class="say">repeat <span class="alt">/ say again</span></td><td>Says once more what the radio said last</td></tr>
 <tr><td class="say">help</td><td>Shows and says a few example commands and the help groups</td></tr>
 <tr><td class="say">help bands / help modes / help windows / help audio / help questions</td><td>Shows and reads the commands of that group</td></tr>
 <tr><td class="say">cancel</td><td>Nothing: stops listening</td></tr>
